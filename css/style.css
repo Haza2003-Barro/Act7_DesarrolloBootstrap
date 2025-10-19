@@ -1,0 +1,405 @@
+.inicio{
+    height: 110vh;
+    background-image: url('../img/platillos.png');
+    background-size: cover;
+}
+.incio-titulo{
+    color: black;
+    margin-top: 40%;
+}
+.x:hover{
+    transform: scale(1.1);
+    transition: 0.5s;
+}
+.w:hover{
+     transform: scale(1.1);
+    transition: 0.5s;
+}
+.btn:hover{
+    transform: scale(1.1);
+    transition: 0.5s;
+}
+.ver{
+    display: inline-block;
+    margin: 2px;
+    background-color: #E4004B ;
+    padding: 8px;
+    border-radius: 18px;
+    text-align: center;
+    text-decoration: none;
+    font-weight: 800;
+}
+.incio-titulo h1{
+    font-family: "Roboto", sans-serif;
+    font-size: 40px;
+}
+.incio-titulo p{
+    font-family: "Pompiere", sans-serif;
+    font-size: 28px;
+}
+.incio-titulo a{
+    font-family: "Playfair Display", serif;
+    font-size: 15px;
+}
+.incio-titulo a:hover{
+    transform: scale(1.1);
+    transition: 0.5s;
+}
+.medio{
+    height: 85vh;
+    background-image: url('../img/frutas.png');
+    background-size: cover;
+}
+.medio-m{
+     color: black;
+    margin-top: 20%;
+}
+.elige{
+     display: inline-block;
+    margin: 2px;
+    background-color: #E4004B ;
+    padding: 8px;
+    border-radius: 18px;
+    text-align: center;
+    text-decoration: none;
+    font-weight: 800;
+}
+.medio-m a:hover{
+    transform: scale(1.1);
+    transition: 0.5s;
+}
+.medio-m h1{
+     font-family: "Roboto", sans-serif;
+    font-size: 37px;
+}
+.medio-m p{
+    font-family: "Playfair Display", serif;
+    font-size: 17px;
+}
+.medio-m a{
+    font-family: "Pompiere", sans-serif;
+    font-size: 17px;
+}
+.por{
+    background-color: #EEEEEE;
+}
+.por h2{
+    font-family: "Roboto", sans-serif;
+    font-size: 35px;
+}
+.por p{
+    font-family: "Playfair Display", serif;
+    font-size: 17px;
+}
+.curva{
+    height: 85vh;
+    background-image: url('../img/fondoCurva.png');
+    background-size: cover;
+}
+.curva h2{
+    color: black;
+    margin-top: 7%;
+    font-family: "Roboto", sans-serif;
+    font-size: 25px;
+}
+.curva-c h1{
+    font-family: "Playfair Display", serif;
+    font-size: 19px;
+    color: black;
+    margin-top: 8%;
+}
+.curva-c img{
+    width: 100px;
+    height: auto;
+}
+.db{
+    width: 100px;
+    height: auto;
+    float: right;
+    margin-top: -46%;
+}
+.d{
+    width: 100px;
+    height: auto;
+    float: right;
+    margin-top: -22%
+}
+.curva-c h2{
+    font-family: "Playfair Display", serif;
+    color: black;
+    font-size: 25px;
+}
+.curva-c h3{
+    font-family: "Playfair Display", serif;
+    color: black;
+    font-size: 17px;
+}
+.curva-c h4{
+    font-family: "Playfair Display", serif;
+    color: black;
+    font-size: 19px;
+}
+.curva-c p{
+    font-family: "Playfair Display", serif;
+    color: black;
+    font-size: 15px;
+}
+.curva-c h6{
+    font-family: "Playfair Display", serif;
+    color: black;
+    font-size: 19px;
+}
+.curva-c h5{
+    font-family: "Playfair Display", serif;
+    color: black;
+    font-size: 17px;
+}
+.añadir{
+    display: inline-block;
+    margin: 2px;
+    background-color: #E4004B ;
+    padding: 8px;
+    border-radius: 18px;
+    text-align: center;
+    text-decoration: none;
+    font-weight: 800;
+}
+.curva-c a{
+    font-family: "Playfair Display", serif;
+    font-size: 12px;
+}
+.curva-c a:hover{
+    transform: scale(1.1);
+    transition: 0.5s;
+}
+.galeria h2{
+    font-family: "Playfair Display", serif;
+    color: black;
+    font-size: 37px;
+}
+.galeria p{
+     font-family: "Roboto", sans-serif;
+     font-size: 20px;
+     color: #F4F5F0;
+}
+.galeria{
+    background-color: #EEEEEE;
+}
+.nu{
+     background-color: #EEEEEE;
+}
+.nu h6{
+    font-family: "Playfair Display", serif;
+    color: black;
+    font-size: 37px;
+}
+.card-text{
+    font-family: "Roboto", sans-serif;
+    color: black;
+    font-size: 13px;
+}
+.card-title{
+    font-family: "Playfair Display", serif;
+    color: black;
+    font-size: 24px;
+}
+.nu a{
+     font-family: "Pompiere", sans-serif;
+     color: white;
+     font-size: 19px;
+}
+.promo{
+    background-color: #EEEEEE;
+}
+.promo h3{
+    font-family: "Playfair Display", serif;
+    color: black;
+    font-size: 37px;
+}
+.s{
+    bottom: 7%;
+    transform: translateX(-30%);
+}
+.carousel-item button{
+     font-family: "Pompiere", sans-serif;
+     font-size: 23px;
+}
+footer{
+            background-color:#EEEEEE;
+            text-align: center;
+            color: black;
+            padding: 40px;
+        }
+        .fab{ 
+            color:#E4004B ;
+            font-size: 1.7em;
+        }
+        .fab:hover{
+            color: turquoise;
+            transform: scale(1.5);
+        }
+
+@media (max-width: 768px) {
+  .inicio {
+    height: 80vh;
+    background-position: center;
+    background-size: cover;
+  }
+
+  .incio-titulo {
+    margin-top: 60%;
+    text-align: center;
+    padding: 0 20px;
+  }
+
+  .incio-titulo h1 {
+    font-size: 28px;
+  }
+
+  .incio-titulo p {
+    font-size: 18px;
+  }
+
+  .incio-titulo a {
+    font-size: 14px;
+  }
+
+  .medio {
+    height: auto;
+    padding: 40px 10px;
+    background-position: center;
+  }
+
+  .medio-m {
+    margin-top: 0;
+    text-align: center;
+  }
+
+  .medio-m h1 {
+    font-size: 26px;
+  }
+
+  .medio-m p {
+    font-size: 15px;
+  }
+
+  .card-img-top {
+    width: 80%;
+    margin: 0 auto;
+    display: block;
+  }
+
+  .card-body {
+    text-align: center;
+  }
+
+  .card-title {
+    font-size: 20px;
+  }
+
+  .card-text {
+    font-size: 12px;
+  }
+
+  .nu h6 {
+    font-size: 26px;
+  }
+
+  .carousel-item img {
+    width: 80%;
+    margin: 0 auto;
+  }
+
+  .carousel-item button {
+    font-size: 16px;
+    padding: 6px 12px;
+    bottom: 10%;
+  }
+
+  .s {
+    bottom: 3%;
+    transform: translateX(-50%);
+  }
+
+  .curva {
+    height: auto;
+    background-position: center;
+    padding: 40px 10px;
+  }
+
+  .curva-c img,
+  .db, .d {
+    float: none;
+    display: block;
+    margin: 10px auto;
+  }
+
+  .curva-c h2,
+  .curva-c h3,
+  .curva-c h4,
+  .curva-c h5,
+  .curva-c h6,
+  .curva-c p {
+    text-align: center;
+    font-size: 15px;
+  }
+
+  h1, h2, h3, h4, h5, h6, p {
+    text-align: center;
+  }
+
+  footer {
+    padding: 25px 10px;
+    font-size: 14px;
+  }
+
+  .fab {
+    font-size: 1.3em;
+    margin: 0 8px;
+  }
+
+  .navbar {
+    background-color: #fff;
+    padding: 10px 20px;
+  }
+
+  .x {
+    font-size: 1.1rem;
+    line-height: 1.2;
+    text-align: left;
+  }
+
+  .navbar-toggler {
+    border: none;
+    outline: none;
+  }
+
+  .navbar-toggler-icon {
+    background-color: transparent;
+    filter: invert(0.4); 
+  }
+
+  .collapse {
+    background-color: #f8f9fa;
+    border-radius: 10px;
+    margin-top: 10px;
+  }
+
+  .navbar-nav .w {
+    display: block;
+    padding: 10px 0;
+    margin: 0;
+    color: #333;
+    font-weight: 500;
+  }
+
+  .navbar-nav .w:hover {
+    background-color: #eaeaea;
+    border-radius: 5px;
+  }
+
+  .navbar-nav .btn {
+    width: 80%;
+    margin: 10px auto;
+  }
+}
